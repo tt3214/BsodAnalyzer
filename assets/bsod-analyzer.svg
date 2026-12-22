@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="BSOD Analyzer">
+  <rect width="256" height="256" rx="56" fill="#1E40AF"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="48" y="62" width="160" height="108" rx="14"/>
+    <path d="M104 202h48M128 170v32"/>
+    <path d="M104 104v10M152 104v10"/>
+    <path d="M108 142c6-10 34-10 40 0"/>
+  </g>
+</svg>

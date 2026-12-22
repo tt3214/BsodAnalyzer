@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>BsodAnalyzer</AssemblyName>
+    <RootNamespace>BsodAnalyzer</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>BSOD Analyzer</Product>
+    <Description>Shows the crash (blue screen) history of this PC, reads the stop code from crash dump headers and explains what to try next.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+  <ItemGroup>
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+</Project>
